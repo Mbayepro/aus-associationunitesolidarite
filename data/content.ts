@@ -61,12 +61,11 @@ export interface PartnerItem {
   description?: string;
 }
 
-export interface TeamMember {
-  name: string;
+export interface CommissionPole {
+  title: string;
   role: string;
-  bio: string;
-  image: string;
-  phone?: string;
+  description: string;
+  icon: "users" | "stethoscope" | "sparkles" | "heart";
 }
 
 export interface StatItem {
@@ -154,7 +153,7 @@ export interface AssociationContent {
   gallery: GalleryItem[];
   videos: VideoItem[];
   partners: PartnerItem[];
-  team: TeamMember[];
+  commissions: CommissionPole[];
   join: {
     title: string;
     subtitle: string;
@@ -167,17 +166,18 @@ export interface AssociationContent {
 
 export const content: AssociationContent = {
   meta: {
-    siteName: "AUS – Yeumbeul & Guédiawaye",
+    siteName: "AUS – Association pour l'Unité et la Solidarité",
     fullName: "Association pour l'Unité et la Solidarité",
     acronym: "AUS",
     slogans: ["Unis pour un impact durable", "AUS en action"],
     description:
-      "Site officiel de l'Association pour l'Unité et la Solidarité (AUS), intervenant à Yeumbeul et Guédiawaye (Sénégal). Actions communautaires, consultations médicales gratuites, citoyenneté et épanouissement de la jeunesse.",
+      "Site officiel de l'Association pour l'Unité et la Solidarité (AUS), basée dans la Banlieue au Sénégal. Actions communautaires, consultations médicales gratuites, citoyenneté et épanouissement de la jeunesse.",
     keywords: [
       "AUS",
+      "Association pour l'Unité et la Solidarité",
       "Association Unité Solidarité",
+      "Banlieue Dakar",
       "Yeumbeul",
-      "Guédiawaye",
       "Diamalaye",
       "Sénégal",
       "Santé solidaire",
@@ -195,69 +195,76 @@ export const content: AssociationContent = {
     phoneSecondary: "+221771576755",
     phoneDisplay: "76 293 77 54 / 77 157 67 55",
     email: "ausyeumbeulnord@gmail.com",
-    address: "Yeumbeul",
+    address: "Banlieue (Yeumbeul)",
     commune: "Yeumbeul",
-    departement: "Guédiawaye",
+    departement: "Banlieue de Dakar",
     pays: "Sénégal",
     facebookUrl: "https://www.facebook.com/profile.php?id=100054573154913",
     facebookDisplayName: "Association pour l'Unité et la Solidarité - AUS",
     whatsappNumber: "221762937754",
     whatsappNumberSecondary: "221771576755",
-    whatsappMessageIntro: "Bonjour AUS, je souhaite vous contacter au sujet de vos actions communautaires à Yeumbeul et Guédiawaye.",
+    whatsappMessageIntro:
+      "Bonjour AUS, je souhaite vous contacter au sujet de vos actions communautaires dans la Banlieue.",
     googleMapsSearchUrl: "https://maps.google.com/?q=Yeumbeul+Dakar+Senegal",
   },
 
   hero: {
-    badge: "Zones d'intervention : Yeumbeul & Guédiawaye",
+    badge: "Basée & active dans la Banlieue",
     title: "Unis pour un impact",
     highlight: "durable & solidaire",
     subtitle:
-      "L'Association pour l'Unité et la Solidarité (AUS) mobilise les énergies locales à Yeumbeul et Guédiawaye pour la santé, l'éducation, le civisme et le développement socio-communautaire.",
+      "L'Association pour l'Unité et la Solidarité (AUS) mobilise les énergies citoyennes dans la Banlieue pour la santé gratuite, l'éducation, le civisme et le développement socio-communautaire.",
     primaryButtonText: "Nous rejoindre",
     secondaryButtonText: "Voir nos actions",
-    emergencyCallout: "Grand succès de la Journée Médicale Gratuite du 10 Octobre à l'École Aliou Kébé : découvrez le bilan et les vidéos !",
+    emergencyCallout:
+      "Grand succès de la Journée Médicale Gratuite du 10 Octobre à l'École Aliou Kébé : découvrez le bilan et les vidéos !",
   },
 
   about: {
-    historyTitle: "Notre histoire et nos zones d'intervention",
+    historyTitle: "Notre histoire et notre ancrage dans la Banlieue",
     historyParagraphs: [
-      "Née de la volonté citoyenne de jeunes engagés, l'AUS (Association pour l'Unité et la Solidarité) déploie ses actions prioritaires dans ses deux grandes zones d'intervention : Yeumbeul et Guédiawaye, pour apporter des réponses concrètes et bienveillantes aux défis quotidiens des populations.",
-      "De Yeumbeul (Diamalaye, Bokk Xalaat) jusqu'à l'ensemble des communes de Guédiawaye, notre engagement s'articule autour de piliers fondamentaux : la santé préventive et curative pour tous, l'accompagnement citoyen de la jeunesse, la cohésion sociale et la protection des personnes vulnérables.",
-      "À travers la devise 'Unis pour un impact durable' et notre cri de ralliement 'AUS en action', nous prouvons chaque jour que la solidarité fraternelle est le moteur le plus puissant de la transformation communautaire.",
+      "Née de la volonté citoyenne de jeunes engagés, l'AUS (Association pour l'Unité et la Solidarité) est basée dans la Banlieue et déploie ses actions de proximité pour apporter des réponses concrètes et bienveillantes aux défis quotidiens des populations.",
+      "À travers toute la Banlieue, notre engagement s'articule autour de piliers fondamentaux : la santé préventive et curative accessible gratuitement, l'accompagnement citoyen de la jeunesse, la cohésion sociale et le soutien aux familles vulnérables.",
+      "Guidés par notre devise « Unis pour un impact durable » et notre dynamique « AUS en action », nous faisons de la solidarité fraternelle le moteur de l'action communautaire.",
     ],
     missionTitle: "Notre Mission & Notre Vision",
     mission:
-      "Fédérer les forces vives de Yeumbeul et Guédiawaye pour promouvoir le bien-être communautaire, faciliter l'accès aux soins de santé de qualité, encourager l'émancipation citoyenne des jeunes et bâtir une solidarité agissante et pérenne.",
+      "Fédérer les forces vives de la Banlieue pour promouvoir le bien-être communautaire, faciliter l'accès aux soins de santé gratuits, encourager l'émancipation citoyenne des jeunes et bâtir une solidarité agissante et pérenne.",
     vision:
-      "Une communauté unie, solidaire, éduquée et en bonne santé, où chaque citoyen, quel que soit son âge ou son milieu, devient un acteur digne du progrès partagé.",
+      "Une communauté unie, solidaire, éduquée et en bonne santé, où chaque citoyen devient un acteur engagé du progrès partagé.",
     values: [
       {
         title: "Unité",
-        description: "Resserrer les liens fraternels entre toutes les couches sociales, les générations et les quartiers de Yeumbeul et Guédiawaye.",
+        description:
+          "Resserrer les liens fraternels entre toutes les couches sociales, les générations et les quartiers de la Banlieue.",
         color: "blue",
         icon: "users",
       },
       {
         title: "Solidarité",
-        description: "Agir avec bienveillance et altruisme auprès des familles démunies, des malades, des enfants et des personnes âgées.",
+        description:
+          "Agir avec bienveillance et altruisme auprès des familles démunies, des malades, des enfants et des personnes âgées.",
         color: "red",
         icon: "heart",
       },
       {
         title: "Santé",
-        description: "Organiser des dépistages, consultations gratuites, sensibilisations bucco-dentaires et dons de médicaments pour préserver la vie.",
+        description:
+          "Organiser des dépistages, consultations gratuites, sensibilisations bucco-dentaires et dons de médicaments pour préserver la vie.",
         color: "green",
         icon: "stethoscope",
       },
       {
         title: "Jeunesse",
-        description: "Valoriser les compétences, le leadership et l'engagement citoyen de la jeunesse pour en faire le fer de lance du renouveau local.",
+        description:
+          "Valoriser les compétences, le leadership et l'engagement citoyen de la jeunesse pour en faire le moteur du développement local.",
         color: "orange",
         icon: "sparkles",
       },
       {
         title: "Développement",
-        description: "Promouvoir des initiatives durables, l'assainissement du cadre de vie, l'éducation et les projets à fort impact communautaire.",
+        description:
+          "Promouvoir des initiatives durables, l'éducation environnementale et les projets à fort impact communautaire.",
         color: "blue",
         icon: "globe",
       },
@@ -278,10 +285,10 @@ export const content: AssociationContent = {
       icon: "stethoscope",
     },
     {
-      value: "2",
-      label: "Zones d'intervention",
-      subtext: "Yeumbeul & Guédiawaye au cœur de nos actions",
-      icon: "users",
+      value: "Banlieue",
+      label: "Zone d'intervention",
+      subtext: "Actions de terrain au service des populations de la Banlieue",
+      icon: "map-pin",
     },
     {
       value: "100%",
@@ -359,8 +366,8 @@ export const content: AssociationContent = {
       category: "Citoyenneté",
       partners: [
         "Engage Sénégal",
-        "Collectif des jeunes de Yeumbeul",
-        "Acteurs territoriaux de Keur Massar",
+        "Collectif des jeunes de la Banlieue",
+        "Acteurs territoriaux locaux",
       ],
       specialties: [
         "Leadership et gouvernance locale",
@@ -420,7 +427,7 @@ export const content: AssociationContent = {
       summary:
         "Grâce au soutien d'Impact Hub Dakar, les enfants des écoles et daaras ont bénéficié de séances d'hygiène bucco-dentaire et de kits offerts.",
       content:
-        "Le partenariat avec le Fonds Yaakaar (Impact Hub Dakar) a permis d'investir les écoles et Daaras pour sensibiliser aux maladies parodontales et aux caries infantiles. Une démonstration concrète de la synergie entre société civile et incubateurs au profit de Yeumbeul et Guédiawaye.",
+        "Le partenariat avec le Fonds Yaakaar (Impact Hub Dakar) a permis d'investir les écoles et Daaras pour sensibiliser aux maladies parodontales et aux caries infantiles. Une démonstration concrète de la synergie entre société civile et incubateurs au profit des populations de la Banlieue.",
       image: "/images/news-2.jpg",
       readTime: "2 min de lecture",
     },
@@ -431,7 +438,7 @@ export const content: AssociationContent = {
       author: "Commission Citoyenneté",
       category: "Engagement Civique",
       summary:
-        "Le rapport issu du panel avec Engage Sénégal formule des recommandations concrètes pour le cadre de vie et la jeunesse de Yeumbeul et Guédiawaye.",
+        "Le rapport issu du panel avec Engage Sénégal formule des recommandations concrètes pour le cadre de vie et la jeunesse de la Banlieue.",
       content:
         "L'AUS a transmis aux autorités communales les conclusions du grand panel citoyen. Le document insiste sur la création d'espaces dédiés aux initiatives de jeunes, l'éclairage public des zones sensibles et la pérennisation des journées de nettoiement (Set-Setal).",
       image: "/images/news-3.jpg",
@@ -555,10 +562,10 @@ export const content: AssociationContent = {
       description: "Mise à disposition des infrastructures scolaires pour l'accueil des patients.",
     },
     {
-      name: "Collectivités de Yeumbeul & Guédiawaye",
+      name: "Collectivités locales de la Banlieue",
       role: "Appui institutionnel territorial",
-      logoText: "Yeumbeul & Guédiawaye",
-      description: "Accompagnement institutionnel de la vie associative et citoyenne dans nos zones d'intervention.",
+      logoText: "Collectivités Locales",
+      description: "Accompagnement institutionnel de la vie associative et citoyenne dans la Banlieue.",
     },
     {
       name: "Consortium Jeunesse Sénégal",
@@ -574,40 +581,43 @@ export const content: AssociationContent = {
     },
   ],
 
-  team: [
+  commissions: [
     {
-      name: "Coordinateur Général AUS",
-      role: "Président / Coordination Générale",
-      bio: "Engagé depuis de nombreuses années pour le développement et la cohésion sociale à Yeumbeul et Guédiawaye.",
-      image: "/images/team-1.jpg",
-      phone: "76 293 77 54 / 77 157 67 55",
+      title: "Bureau Exécutif & Coordination",
+      role: "Pilotage associatif & Partenariats",
+      description:
+        "Assure l'orientation générale de l'AUS, la transparence associative et les relations avec les partenaires institutionnels.",
+      icon: "users",
     },
     {
-      name: "Responsable Pôle Santé",
-      role: "Commission Santé & Actions Médicales",
-      bio: "Supervise la logistique des consultations gratuites, les relations avec l'UCAD et les postes de santé.",
-      image: "/images/team-2.jpg",
+      title: "Commission Santé & Prévention",
+      role: "Consultations gratuites & Pharmacie solidaire",
+      description:
+        "Coordonne les campagnes médicales multidisciplinaires, la prévention bucco-dentaire dans les écoles et daaras et la dotation en médicaments.",
+      icon: "stethoscope",
     },
     {
-      name: "Secrétaire Générale",
-      role: "Administration & Partenariats",
-      bio: "Coordination des projets institutionnels, suivi des conventions avec Impact Hub et Engage Sénégal.",
-      image: "/images/team-3.jpg",
+      title: "Pôle Jeunesse, Éducation & Citoyenneté",
+      role: "Panels citoyens & Éducation environnementale",
+      description:
+        "Anime les cadres de dialogue citoyen, le leadership des jeunes et les activités éducatives sur le terrain.",
+      icon: "sparkles",
     },
     {
-      name: "Responsable Jeunesse & Citoyenneté",
-      role: "Mobilisation & Actions Sociales",
-      bio: "Anime le réseau des bénévoles et pilote les panels citoyens ainsi que les actions de terrain.",
-      image: "/images/team-4.jpg",
+      title: "Pôle Solidarité & Mobilisation",
+      role: "Action sociale & Logistique communautaire",
+      description:
+        "Mobilise les bénévoles dans les quartiers de la Banlieue pour accompagner les familles, enfants et personnes âgées.",
+      icon: "heart",
     },
   ],
 
   join: {
     title: "Rejoignez l'AUS ou apportez votre soutien",
     subtitle:
-      "Chaque compétence, chaque heure donnée et chaque contribution fait grandir nos communautés à Yeumbeul et Guédiawaye. Choisissez votre manière d'agir avec nous !",
+      "Chaque compétence, chaque heure donnée et chaque contribution renforce nos actions solidaires dans la Banlieue. Choisissez votre manière d'agir avec nous !",
     volunteerBenefits: [
-      "Agir directement pour les enfants et les familles démunies de Yeumbeul et Guédiawaye",
+      "Agir directement pour les enfants et les familles de la Banlieue",
       "Participer à des actions médicales concrètes de haute utilité publique",
       "Développer ses compétences en gestion de projet associatif et leadership",
       "Faire partie d'une équipe fraternelle, dynamique et reconnue sur le terrain",
@@ -624,13 +634,13 @@ export const content: AssociationContent = {
   donations: {
     title: "Soutenez nos actions sur le terrain",
     subtitle:
-      "Chaque don finance directement l'achat de médicaments essentiels, les kits d'hygiène pour les enfants et le déploiement logistique de nos journées citoyennes à Yeumbeul.",
+      "Chaque don finance directement l'achat de médicaments essentiels, les kits d'hygiène pour les enfants et le déploiement logistique de nos journées citoyennes dans la Banlieue.",
     waveNumber: "762937754",
     waveNumberSecondary: "771576755",
-    waveRecipient: "AUS – Yeumbeul",
+    waveRecipient: "AUS – Solidarité",
     orangeMoneyNumber: "771576755",
     orangeMoneyNumberSecondary: "762937754",
-    orangeMoneyRecipient: "AUS – Yeumbeul",
+    orangeMoneyRecipient: "AUS – Solidarité",
     phoneDisplay: "76 293 77 54 / 77 157 67 55",
     impactExamples: [
       {
@@ -647,7 +657,7 @@ export const content: AssociationContent = {
       },
       {
         amount: "Actions de Terrain",
-        description: "Logistique communautaire pour nos campagnes médicales et citoyennes à Yeumbeul et Guédiawaye.",
+        description: "Logistique communautaire pour nos campagnes médicales et citoyennes dans la Banlieue.",
       },
     ],
     transparencyNote:
@@ -659,14 +669,14 @@ export const content: AssociationContent = {
       id: "faq-adhesion",
       question: "Comment puis-je adhérer à l'Association pour l'Unité et la Solidarité (AUS) ?",
       answer:
-        "L'adhésion est ouverte à toute personne partageant nos valeurs de solidarité, d'entraide et de citoyenneté. Vous pouvez remplir le formulaire d'adhésion sur ce site pour être mis en relation directe avec notre bureau via WhatsApp, ou venir nous rencontrer lors de nos réunions publiques à Yeumbeul.",
+        "L'adhésion est ouverte à toute personne partageant nos valeurs de solidarité, d'entraide et de citoyenneté. Vous pouvez remplir le formulaire d'adhésion sur ce site pour être mis en relation directe avec notre bureau via WhatsApp, ou venir nous rencontrer lors de nos activités dans la Banlieue.",
       category: "Adhésion & Bénévolat",
     },
     {
       id: "faq-geographie",
-      question: "Faut-il obligatoirement résider à Yeumbeul pour participer ?",
+      question: "Faut-il obligatoirement résider dans la Banlieue pour participer ?",
       answer:
-        "Non. Même si notre siège et nos actions prioritaires sont ancrés à Yeumbeul, de nombreux membres, sympathisants et professionnels de santé viennent de tout Dakar, de l'UCAD, d'autres communes ou de la diaspora sénégalaise.",
+        "Non. Même si notre base et nos actions prioritaires sont ancrées dans la Banlieue, de nombreux membres, sympathisants et professionnels de santé viennent de tout Dakar, de l'UCAD, d'autres régions ou de la diaspora sénégalaise.",
       category: "Adhésion & Bénévolat",
     },
     {

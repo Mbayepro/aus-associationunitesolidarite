@@ -22,7 +22,7 @@ const HERO_SLIDES = [
     tag: "Wérgu Yaram • Santé Communautaire",
     title: "Un modèle citoyen d'unité, de santé gratuite et de solidarité",
     subtitle:
-      "Consultations médicales multidisciplinaires gratuites, dons de médicaments et prévention sanitaire au cœur de Yeumbeul et Guédiawaye.",
+      "Consultations médicales multidisciplinaires gratuites, dons de médicaments et prévention sanitaire au cœur de la Banlieue.",
     accent: "from-emerald-400 to-teal-300",
   },
   {
@@ -36,7 +36,7 @@ const HERO_SLIDES = [
   {
     image: "/images/real-panel-1.jpg",
     tag: "Bokk & Ligeey • Participation Citoyenne",
-    title: "Une alliance par les jeunes et pour la communauté à Yeumbeul & Guédiawaye",
+    title: "Une alliance par les jeunes et pour la communauté dans la Banlieue",
     subtitle:
       "Panels citoyens, éducation environnementale (Eco Edu) et mobilisation de la jeunesse avec le Consortium Jeunesse Sénégal et Engage Sénégal.",
     accent: "from-sky-300 to-blue-400",
@@ -46,7 +46,7 @@ const HERO_SLIDES = [
     tag: "Bennoo • Solidarité de Terrain",
     title: "Unis pour un impact durable auprès des familles vulnérables",
     subtitle:
-      "Des familles, enfants et personnes âgées accompagnés grâce à l'engagement bénévole des médecins, dentistes de l'UCAD et jeunes leaders de nos quartiers.",
+      "Des familles, enfants et personnes âgées accompagnés grâce à l'engagement bénévole des médecins, dentistes de l'UCAD et jeunes engagés de la Banlieue.",
     accent: "from-rose-300 to-orange-300",
   },
 ];
@@ -121,7 +121,7 @@ export default function CjsHeroSlider() {
             <div className="flex flex-wrap items-center gap-2.5">
               <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-extrabold uppercase tracking-wider bg-emerald-500/20 text-emerald-300 border border-emerald-400/40 backdrop-blur-md">
                 <MapPin className="w-3.5 h-3.5 text-emerald-400" />
-                Zones : Yeumbeul &amp; Guédiawaye
+                Basée &amp; active dans la Banlieue
               </span>
               <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold bg-white/10 text-amber-200 border border-white/20 backdrop-blur-md">
                 <Sparkles className="w-3.5 h-3.5 text-amber-400" />
@@ -188,7 +188,7 @@ export default function CjsHeroSlider() {
                   #AUSenAction
                 </span>
                 <h2 className="text-base font-black text-white truncate">
-                  AUS – Yeumbeul &amp; Guédiawaye
+                  AUS – Banlieue • Sénégal
                 </h2>
                 <p className="text-xs text-slate-300 mt-0.5">
                   « Unis pour un impact durable »

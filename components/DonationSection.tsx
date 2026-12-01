@@ -33,7 +33,7 @@ export function DonationSection({ className = "" }: { className?: string }) {
   const whatsappDonationUrl = `https://wa.me/${contact.whatsappNumber}?text=${encodeURIComponent(
     `Bonjour AUS, je souhaite faire un don (${
       selectedMethod === "wave" ? "Wave" : "Orange Money"
-    }) pour soutenir vos actions communautaires à Yeumbeul et Guédiawaye.`
+    }) pour soutenir vos actions communautaires dans la Banlieue.`
   )}`;
 
   const activeTheme =
@@ -163,7 +163,7 @@ export function DonationSection({ className = "" }: { className?: string }) {
                         Compte {activeTheme.name} officiel
                       </span>
                       <span className="text-sm sm:text-base font-black text-slate-900">
-                        AUS – Yeumbeul &amp; Guédiawaye
+                        AUS – Solidarité
                       </span>
                     </div>
                   </div>
@@ -258,7 +258,7 @@ export function DonationSection({ className = "" }: { className?: string }) {
                 <h3 className="text-xl font-extrabold">À quoi sert votre soutien ?</h3>
                 <p className="mt-1.5 text-xs text-blue-100 leading-relaxed">
                   Chaque contribution, libre et selon vos moyens, est investie à 100 % sur le terrain pour les familles de{" "}
-                  <strong>Yeumbeul et Guédiawaye</strong> :
+                  <strong>la Banlieue</strong> :
                 </p>
 
                 <div className="mt-5 space-y-3">

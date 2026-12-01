@@ -26,8 +26,6 @@ const organizationJsonLd = {
   alternateName: [
     "AUS",
     "AUS Sénégal",
-    "AUS Yeumbeul",
-    "AUS Guédiawaye",
     "Association pour l'Unité et la Solidarité",
     "Association Unité et Solidarité",
   ],
@@ -40,13 +38,12 @@ const organizationJsonLd = {
   telephone: content.contact.phone,
   address: {
     "@type": "PostalAddress",
-    addressLocality: "Yeumbeul",
-    addressRegion: "Guédiawaye, Dakar",
+    addressLocality: "Banlieue de Dakar",
+    addressRegion: "Dakar",
     addressCountry: "SN",
   },
   areaServed: [
-    { "@type": "City", name: "Yeumbeul" },
-    { "@type": "City", name: "Guédiawaye" },
+    { "@type": "Place", name: "Banlieue de Dakar" },
     { "@type": "City", name: "Dakar" },
     { "@type": "Country", name: "Sénégal" },
   ],
@@ -59,13 +56,13 @@ export const metadata: Metadata = {
     canonical: "/",
   },
   title: {
-    default: `${content.meta.acronym} – ${content.meta.fullName} | Yeumbeul & Guédiawaye`,
+    default: `${content.meta.acronym} – ${content.meta.fullName} | Sénégal`,
     template: `%s | ${content.meta.acronym} – ${content.meta.fullName}`,
   },
   description: content.meta.description,
   keywords: content.meta.keywords,
   authors: [{ name: "Association pour l'Unité et la Solidarité (AUS)" }],
-  creator: "AUS Yeumbeul Nord",
+  creator: "AUS",
   publisher: "AUS",
   icons: {
     icon: "/logo.png",
@@ -75,7 +72,7 @@ export const metadata: Metadata = {
   appleWebApp: {
     capable: true,
     statusBarStyle: "default",
-    title: "AUS Yeumbeul",
+    title: "AUS",
   },
   openGraph: {
     title: `${content.meta.acronym} – ${content.meta.fullName}`,
@@ -88,7 +85,7 @@ export const metadata: Metadata = {
         width: 1200,
         height: 630,
         type: "image/jpeg",
-        alt: "Association pour l'Unité et la Solidarité - Yeumbeul Nord",
+        alt: "Association pour l'Unité et la Solidarité (AUS)",
       },
     ],
     locale: "fr_SN",

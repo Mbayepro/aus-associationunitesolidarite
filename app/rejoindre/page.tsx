@@ -18,7 +18,7 @@ import {
 export const metadata: Metadata = {
   title: "Rejoindre & Soutenir l'AUS – Adhésion & Bénévolat",
   description:
-    "Rejoignez l'Association pour l'Unité et la Solidarité à Yeumbeul Nord : devenez bénévole, professionnel de santé partenaire ou donateur pour un impact durable.",
+    "Rejoignez l'Association pour l'Unité et la Solidarité dans la Banlieue : devenez bénévole, professionnel de santé partenaire ou donateur pour un impact durable.",
 };
 
 export default function RejoindrePage() {

@@ -83,7 +83,7 @@ export default function ActionsPage() {
           </Reveal>
           <Reveal delay={200}>
             <p className="mt-4 text-base sm:text-lg text-slate-600">
-              Des initiatives concrètes organisées à <strong>Yeumbeul</strong> et <strong>Guédiawaye</strong> pour la santé publique, l&apos;éducation bucco-dentaire et l&apos;éveil citoyen.
+              Des initiatives concrètes organisées dans <strong>la Banlieue</strong> pour la santé publique, l&apos;éducation bucco-dentaire et l&apos;éveil citoyen.
             </p>
           </Reveal>
         </div>

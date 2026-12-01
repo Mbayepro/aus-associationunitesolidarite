@@ -177,7 +177,7 @@ export default function CertificatePreview({
       ctx.fillStyle = "#475569";
       ctx.font = "bold 16px Arial, sans-serif";
       ctx.fillText(
-        "ZONES D'INTERVENTION : YEUMBEUL & GUÉDIAWAYE  •  « UNIS POUR UN IMPACT DURABLE »",
+        "BASÉE DANS LA BANLIEUE  •  « UNIS POUR UN IMPACT DURABLE »",
         w / 2,
         180
       );
@@ -323,10 +323,10 @@ export default function CertificatePreview({
       ctx.fillText("A U S", stampX, stampY + 4);
       ctx.fillStyle = "#DC2626";
       ctx.font = "bold 11px Arial, sans-serif";
-      ctx.fillText("YEUMBEUL • GUÉDIAWAYE", stampX, stampY + 22);
+      ctx.fillText("BANLIEUE • SÉNÉGAL", stampX, stampY + 22);
       ctx.fillStyle = "#16A34A";
       ctx.font = "bold 10px Arial, sans-serif";
-      ctx.fillText("SÉNÉGAL", stampX, stampY + 38);
+      ctx.fillText("UNITÉ & SOLIDARITÉ", stampX, stampY + 38);
       ctx.restore();
 
       // Signataire 2 (Droite)
@@ -376,13 +376,13 @@ export default function CertificatePreview({
   };
 
   const whatsappShareText = `*ASSOCIATION POUR L'UNITÉ ET LA SOLIDARITÉ (AUS)*
-_Zones d'intervention : Yeumbeul & Guédiawaye_
+_Basée & active dans la Banlieue_
 
 Félicitations *${fullRecipient}* !
 Le Bureau Exécutif de l'AUS a l'honneur de vous délivrer votre *${meta.label}* (Réf: *${certificate.reference}*) en qualité de *${certificate.recipientRole}* dans le cadre de : *${certificate.activityTitle}* (${certificate.zone}).
 
 Merci pour votre engagement exceptionnel !
-*#AUSenAction #Yeumbeul #Guédiawaye*`;
+*#AUSenAction #Solidarité*`;
 
   const cleanPhone = (certificate.recipientPhone || "").replace(/[^0-9]/g, "");
   const formattedWaPhone =
@@ -486,7 +486,7 @@ Merci pour votre engagement exceptionnel !
                   ASSOCIATION POUR L&apos;UNITÉ ET LA SOLIDARITÉ
                 </h3>
                 <p className="text-[11px] font-bold text-aus-orange-600">
-                  Zones d&apos;intervention : Yeumbeul &amp; Guédiawaye
+                  Basée &amp; active dans la Banlieue
                 </p>
               </div>
             </div>
@@ -588,9 +588,9 @@ Merci pour votre engagement exceptionnel !
                     A U S
                   </span>
                   <span className="text-[8px] font-extrabold text-aus-red-600 uppercase">
-                    Yeumbeul • Guédiawaye
+                    Banlieue • Sénégal
                   </span>
-                  <span className="text-[8px] font-bold text-emerald-700">SÉNÉGAL</span>
+                  <span className="text-[8px] font-bold text-emerald-700">SOLIDARITÉ</span>
                 </div>
               </div>
             </div>

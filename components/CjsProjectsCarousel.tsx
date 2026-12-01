@@ -77,7 +77,7 @@ export default function CjsProjectsCarousel() {
               <CjsArrowSvg className="w-8 sm:w-10 h-auto fill-aus-orange-500 ml-3" />
             </h2>
             <p className="mt-3 text-sm sm:text-base text-slate-300 max-w-2xl">
-              Défilement de nos campagnes médicales gratuites, actions dans les écoles et panels citoyens à Yeumbeul et Guédiawaye.
+              Défilement de nos campagnes médicales gratuites, actions dans les écoles et panels citoyens à travers la Banlieue.
             </p>
           </Reveal>
 

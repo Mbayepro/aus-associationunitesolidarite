@@ -10,9 +10,9 @@ import { WhatsAppShareButton } from "@/components/WhatsAppShareButton";
 import { Calendar, User, Clock, ArrowRight, Tag, Share2 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Actualités & Communiqués – AUS Yeumbeul Nord",
+  title: "Actualités & Communiqués – AUS",
   description:
-    "Suivez toutes les actualités, annonces officielles et bilans d'actions de l'Association pour l'Unité et la Solidarité à Yeumbeul Nord et Keur Massar.",
+    "Suivez toutes les actualités, annonces officielles et bilans d'actions de l'Association pour l'Unité et la Solidarité dans la Banlieue.",
 };
 
 export default function ActualitesPage() {

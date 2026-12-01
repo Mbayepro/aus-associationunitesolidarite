@@ -2,7 +2,7 @@
   "id": "/",
   "name": "AUS – Association pour l'Unité et la Solidarité",
   "short_name": "AUS",
-  "description": "Application officielle de l'Association pour l'Unité et la Solidarité (AUS) à Yeumbeul et Guédiawaye.",
+  "description": "Application officielle de l'Association pour l'Unité et la Solidarité (AUS), basée et active dans la Banlieue.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

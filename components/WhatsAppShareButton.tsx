@@ -25,15 +25,18 @@ export function WhatsAppShareButton({
 
   const handleShare = () => {
     const currentUrl =
-      url || (typeof window !== "undefined" ? window.location.href : "https://aus-yeumbeul-nord.sn");
-    
+      url ||
+      (typeof window !== "undefined"
+        ? window.location.href
+        : "https://associationpourluniteetlasolidarite.com");
+
     const messageParts = [
-      `*AUS – Association pour l'Unité et la Solidarité* (Yeumbeul Nord)`,
+      `*AUS – Association pour l'Unité et la Solidarité*`,
       `*${title}*`,
       summary ? `\n${summary}` : "",
       `\nDécouvrez les détails sur notre site :`,
       currentUrl,
-      `\n#AUSenAction #YeumbeulNord #Solidarité`,
+      `\n#AUSenAction #Solidarité`,
     ].filter(Boolean);
 
     const shareUrl = `https://api.whatsapp.com/send?text=${encodeURIComponent(

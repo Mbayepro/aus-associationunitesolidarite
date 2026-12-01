@@ -6,7 +6,7 @@ const TOP_ITEMS = [
   "Bokk • Inclusion & Citoyenneté",
   "Jàng • Sensibilisation & Écoles",
   "Ligeey • Solidarité de Terrain",
-  "Yeumbeul & Guédiawaye",
+  "La Banlieue en Action",
   "Unis pour un impact durable",
 ];
 

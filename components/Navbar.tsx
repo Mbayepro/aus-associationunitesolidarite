@@ -85,7 +85,7 @@ export default function Navbar() {
             </a>
             <div className="hidden lg:flex items-center gap-1.5 text-slate-300">
               <MapPin className="w-3.5 h-3.5 text-aus-green-500" />
-              <span>Yeumbeul • Zones : Yeumbeul & Guédiawaye</span>
+              <span>Basée dans la Banlieue • Sénégal</span>
             </div>
           </div>
 
@@ -118,25 +118,25 @@ export default function Navbar() {
             {/* Logo and Association Name */}
             <Link href="/" className="flex items-center gap-3 group">
               <div className="relative w-11 h-11 sm:w-13 sm:h-13 flex-shrink-0 rounded-full border-2 border-aus-blue-500/20 p-0.5 bg-white shadow-sm transition-transform duration-500 group-hover:scale-110 group-hover:rotate-[360deg]">
-                <Image
-                  src="/logo.png"
-                  alt="Logo AUS Yeumbeul Nord"
-                  fill
-                  sizes="52px"
-                  className="object-contain rounded-full"
-                  priority
-                />
-              </div>
-              <div className="flex flex-col">
-                <div className="flex items-center gap-1.5">
-                  <span className="font-extrabold text-lg sm:text-xl tracking-tight text-aus-blue-900 group-hover:text-aus-blue-700 transition-colors">
-                    AUS
-                  </span>
-                  <span className="hidden sm:inline-block w-1.5 h-1.5 rounded-full bg-aus-red-600"></span>
-                  <span className="hidden sm:inline-block text-xs font-semibold uppercase tracking-wider text-slate-500">
-                    Yeumbeul
-                  </span>
+                  <Image
+                    src="/logo.png"
+                    alt="Logo AUS"
+                    fill
+                    sizes="52px"
+                    className="object-contain rounded-full"
+                    priority
+                  />
                 </div>
+                <div className="flex flex-col">
+                  <div className="flex items-center gap-1.5">
+                    <span className="font-extrabold text-lg sm:text-xl tracking-tight text-aus-blue-900 group-hover:text-aus-blue-700 transition-colors">
+                      AUS
+                    </span>
+                    <span className="hidden sm:inline-block w-1.5 h-1.5 rounded-full bg-aus-red-600"></span>
+                    <span className="hidden sm:inline-block text-xs font-semibold uppercase tracking-wider text-slate-500">
+                      Banlieue
+                    </span>
+                  </div>
                 <span className="text-[11px] sm:text-xs text-slate-600 line-clamp-1 italic font-medium">
                   {content.meta.slogans[0]}
                 </span>

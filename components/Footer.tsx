@@ -312,9 +312,7 @@ export default function Footer() {
             © {currentYear} AUS – {content.meta.fullName}. Association à but non lucratif régie par la loi sénégalaise.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-3">
-            <span className="text-slate-400">Siège : Yeumbeul</span>
-            <span>•</span>
-            <span className="text-slate-400">Zones : Yeumbeul & Guédiawaye</span>
+            <span className="text-slate-400">Basée dans la Banlieue • Sénégal</span>
           </div>
         </div>
       </div>

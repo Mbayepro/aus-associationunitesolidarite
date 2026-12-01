@@ -19,18 +19,18 @@ export default function WhatsAppJoinForm() {
   const roles = content.join.rolesAvailable;
   const [fullName, setFullName] = useState("");
   const [phone, setPhone] = useState("");
-  const [location, setLocation] = useState("Yeumbeul");
+  const [location, setLocation] = useState("Banlieue");
   const [role, setRole] = useState(roles[0]);
   const [availability, setAvailability] = useState("Week-ends et événements");
   const [message, setMessage] = useState("");
 
   // Generate clean formatted WhatsApp message
-  const generatedMessage = `*ADHÉSION / SOUTIEN AUS - YEUMBEUL*
+  const generatedMessage = `*ADHÉSION / SOUTIEN AUS*
 Bonjour l'équipe de l'AUS, je souhaite vous rejoindre et apporter ma contribution !
 
 - *Nom & Prénom* : ${fullName || "Non renseigné"}
 - *Téléphone* : ${phone || "Non renseigné"}
-- *Quartier / Ville* : ${location || "Yeumbeul"}
+- *Quartier / Ville* : ${location || "Banlieue"}
 - *Rôle souhaité* : ${role}
 - *Disponibilité* : ${availability}
 ${message ? `- *Message personnel* : ${message}\n` : ""}

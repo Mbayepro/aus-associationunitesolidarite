@@ -20,9 +20,9 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Qui sommes-nous – Mission, Valeurs et Équipe",
+  title: "Qui sommes-nous – Mission, Valeurs et Organisation",
   description:
-    "Découvrez l'histoire, la mission, les valeurs et l'équipe de l'Association pour l'Unité et la Solidarité (AUS), intervenant à Yeumbeul et Guédiawaye.",
+    "Découvrez l'histoire, la mission, les valeurs et l'organisation de l'Association pour l'Unité et la Solidarité (AUS), basée et active dans la Banlieue.",
 };
 
 const valueIcons: Record<string, LucideIcon> = {
@@ -48,7 +48,7 @@ const getValueColor = (color: string) => {
   }
 };
 
-const places = ["Yeumbeul", "Guédiawaye", "Diamalaye", "Terrain Bokk Xalaat"];
+const places = ["Banlieue", "Yeumbeul", "Diamalaye", "Terrain Bokk Xalaat"];
 
 export default function QuiSommesNousPage() {
   return (
@@ -72,7 +72,7 @@ export default function QuiSommesNousPage() {
           </Reveal>
           <Reveal delay={200}>
             <p className="mt-4 text-base sm:text-lg text-slate-600">
-              Une force vive citoyenne intervenant à Yeumbeul et Guédiawaye, guidée par notre devise :
+              Une force vive citoyenne basée et active dans la Banlieue, guidée par notre devise :
               <span className="font-bold text-aus-blue-800"> « {content.meta.slogans[0]} »</span>.
             </p>
           </Reveal>
@@ -191,57 +191,45 @@ export default function QuiSommesNousPage() {
           </div>
         </div>
 
-        {/* Section 4 : L'Équipe de l'Association */}
+        {/* Section 4 : Organisation & Commissions de l'AUS (100% factuel, sans fausses photos) */}
         <div>
           <Reveal className="text-center max-w-2xl mx-auto mb-10">
             <span className="text-xs font-bold uppercase tracking-widest text-emerald-700 bg-green-50 px-3 py-1 rounded-full border border-green-100">
-              Bureau & Commissions
+              Structure &amp; Commissions
             </span>
             <h2 className="mt-2 text-2xl sm:text-3xl font-black text-slate-900">
-              L'Équipe dirigeante de l'AUS
+              Comment s&apos;organise l&apos;AUS sur le terrain
             </h2>
             <p className="mt-2 text-sm text-slate-600">
-              Des bénévoles dévoués qui œuvrent avec rigueur et passion pour faire rayonner nos actions.
+              Des pôles complémentaires animés par des membres et bénévoles engagés au service de la Banlieue.
             </p>
           </Reveal>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {content.team.map((member, i) => (
-              <Reveal key={i} delay={i * 110} variant="up">
-                <div className="group h-full bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-2 flex flex-col">
-                  <div className="relative aspect-square w-full bg-slate-100 overflow-hidden">
-                    <Image
-                      src={member.image}
-                      alt={member.name}
-                      fill
-                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
-                      className="object-cover transition-transform duration-700 group-hover:scale-110"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-aus-blue-900/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-                    <div className="absolute bottom-2 left-2 right-2">
-                      <span className="text-[11px] font-bold px-2 py-0.5 rounded bg-black/60 text-white backdrop-blur-sm block truncate text-center">
-                        {member.role}
-                      </span>
-                    </div>
-                  </div>
-
-                  <div className="p-4 flex-1 flex flex-col justify-between">
+            {content.commissions.map((pole, i) => {
+              const Icon = valueIcons[pole.icon] ?? Users;
+              return (
+                <Reveal key={i} delay={i * 110} variant="up">
+                  <div className="group h-full bg-white rounded-3xl p-6 border border-slate-200 shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-2 flex flex-col justify-between">
                     <div>
-                      <h3 className="font-bold text-slate-900 text-base">{member.name}</h3>
-                      <p className="text-xs text-aus-blue-700 font-medium mt-0.5">{member.role}</p>
-                      <p className="text-xs text-slate-600 mt-2 line-clamp-3">{member.bio}</p>
+                      <div className="w-12 h-12 rounded-2xl bg-aus-blue-50 text-aus-blue-700 flex items-center justify-center mb-4 group-hover:bg-aus-blue-700 group-hover:text-white transition-colors">
+                        <Icon className="w-6 h-6" />
+                      </div>
+                      <h3 className="font-black text-slate-900 text-base">{pole.title}</h3>
+                      <p className="text-xs text-aus-orange-600 font-bold mt-1">{pole.role}</p>
+                      <p className="text-xs sm:text-sm text-slate-600 mt-3 leading-relaxed">
+                        {pole.description}
+                      </p>
                     </div>
 
-                    {member.phone && (
-                      <div className="mt-3 pt-2 border-t border-slate-100 text-xs text-slate-500 flex items-center gap-1">
-                        <Phone className="w-3 h-3 text-emerald-600" />
-                        <span>{member.phone}</span>
-                      </div>
-                    )}
+                    <div className="mt-5 pt-3 border-t border-slate-100 text-xs text-slate-500 flex items-center gap-1.5">
+                      <Phone className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
+                      <span>{content.contact.phoneDisplay}</span>
+                    </div>
                   </div>
-                </div>
-              </Reveal>
-            ))}
+                </Reveal>
+              );
+            })}
           </div>
         </div>
 
@@ -257,10 +245,10 @@ export default function QuiSommesNousPage() {
               <Heart className="relative w-8 h-8 text-aus-red-500 fill-current" />
             </div>
             <h2 className="relative text-2xl sm:text-3xl font-black">
-              Envie de rejoindre l'aventure humaine de l'AUS ?
+              Envie de rejoindre l&apos;aventure humaine de l&apos;AUS ?
             </h2>
             <p className="relative mt-2 text-slate-300 text-sm sm:text-base max-w-xl">
-              Toutes les compétences sont les bienvenues pour bâtir un Yeumbeul Nord uni et solidaire.
+              Toutes les compétences sont les bienvenues pour renforcer l&apos;unité et la solidarité dans la Banlieue.
             </p>
             <div className="relative mt-6 flex flex-wrap gap-4 justify-center">
               <Link

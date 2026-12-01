@@ -16,7 +16,7 @@ export interface CertificateItem {
   recipientRole: string; // Ex: Chirurgien-Dentiste Bénévole
   activityTitle: string; // Ex: Journée de consultation médicale gratuite
   activityDate: string; // Ex: Samedi 10 Octobre 2026
-  zone: string; // Ex: Yeumbeul & Guédiawaye
+  zone: string; // Ex: Banlieue
   customMessage: string;
   issueDate: string; // Ex: 09 Novembre 2026
   issuedAtCity: string; // Ex: Yeumbeul
@@ -43,7 +43,7 @@ export const CERTIFICATE_TYPES: Record<
     heading: "ATTESTATION D'ENGAGEMENT BÉNÉVOLE",
     subtitle: "Décernée en reconnaissance d'un dévouement exemplaire au service de la communauté",
     defaultMessage:
-      "Pour son engagement remarquable, son sens élevé du devoir citoyen et sa participation active sur le terrain dans nos zones d'intervention de Yeumbeul et Guédiawaye, contribuant directement à la réussite de nos missions sociales et humanitaires.",
+      "Pour son engagement remarquable, son sens élevé du devoir citoyen et sa participation active sur le terrain dans la Banlieue, contribuant directement à la réussite de nos missions sociales et humanitaires.",
     badgeColor: "#124B9C",
   },
   medical: {
@@ -59,7 +59,7 @@ export const CERTIFICATE_TYPES: Record<
     heading: "DIPLÔME D'HONNEUR & DE RECONNAISSANCE",
     subtitle: "En témoignage de gratitude officielle pour un soutien précieux et durable",
     defaultMessage:
-      "L'Association pour l'Unité et la Solidarité (AUS) exprime sa reconnaissance officielle pour l'appui constant, la solidarité agissante et la contribution déterminante au rayonnement de nos œuvres sociales à Yeumbeul et Guédiawaye.",
+      "L'Association pour l'Unité et la Solidarité (AUS) exprime sa reconnaissance officielle pour l'appui constant, la solidarité agissante et la contribution déterminante au rayonnement de nos œuvres sociales dans la Banlieue.",
     badgeColor: "#EA580C",
   },
   participation: {
@@ -67,7 +67,7 @@ export const CERTIFICATE_TYPES: Record<
     heading: "CERTIFICAT DE PARTICIPATION CITOYENNE",
     subtitle: "Attestant de la participation active aux travaux, panels et initiatives de l'AUS",
     defaultMessage:
-      "Pour sa présence active, la qualité de ses contributions et son esprit constructif lors de cette activité majeure dédiée à l'éveil citoyen, à l'éducation et au développement durable de nos quartiers.",
+      "Pour sa présence active, la qualité de ses contributions et son esprit constructif lors de cette activité majeure dédiée à l'éveil citoyen, à l'éducation et au développement durable de la Banlieue.",
     badgeColor: "#DC2626",
   },
   membre: {
@@ -75,7 +75,7 @@ export const CERTIFICATE_TYPES: Record<
     heading: "ATTESTATION DE MEMBRE ACTIF",
     subtitle: "Certifiant l'adhésion et la participation régulière à la vie associative de l'AUS",
     defaultMessage:
-      "Est reconnu(e) comme membre actif de l'Association pour l'Unité et la Solidarité (AUS), portant haut les valeurs d'Unité, de Solidarité, de Santé et de Citoyenneté au cœur de Yeumbeul et Guédiawaye.",
+      "Est reconnu(e) comme membre actif de l'Association pour l'Unité et la Solidarité (AUS), portant haut les valeurs d'Unité, de Solidarité, de Santé et de Citoyenneté au cœur de la Banlieue.",
     badgeColor: "#124B9C",
   },
 };
@@ -99,14 +99,14 @@ export interface SiteTextSettings {
 }
 
 export const DEFAULT_SITE_TEXTS: SiteTextSettings = {
-  zonesBadge: "Zones d'intervention : Yeumbeul & Guédiawaye",
-  ctaHeading: "Prêt à faire la différence à Yeumbeul et Guédiawaye ?",
+  zonesBadge: "Basée & active dans la Banlieue",
+  ctaHeading: "Prêt à faire la différence dans la Banlieue ?",
   ctaSubtitle:
     "Rejoignez notre réseau de bénévoles, soutenez nos journées médicales gratuites ou proposez un partenariat.",
   siteDescription: content.meta.description,
   sloganPrimary: content.meta.slogans[0],
   sloganHashtag: content.meta.slogans[1],
-  locationLabel: "Yeumbeul • Sénégal",
+  locationLabel: "Banlieue • Sénégal",
   phoneDisplay: content.contact.phoneDisplay,
   email: content.contact.email,
 };

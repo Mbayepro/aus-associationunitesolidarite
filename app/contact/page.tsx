@@ -15,7 +15,7 @@ import {
 export const metadata: Metadata = {
   title: "Contact – Association pour l'Unité et la Solidarité (AUS)",
   description:
-    "Contactez l'AUS à Yeumbeul : téléphones 76 293 77 54 / 77 157 67 55, email ausyeumbeulnord@gmail.com, page Facebook et permanence.",
+    "Contactez l'AUS dans la Banlieue : téléphones 76 293 77 54 / 77 157 67 55, email ausyeumbeulnord@gmail.com et page Facebook officielle.",
 };
 
 export default function ContactPage() {
@@ -61,7 +61,7 @@ export default function ContactPage() {
                   76 293 77 54 / 77 157 67 55
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-600 mt-2">
-                  Joignable 7j/7 pour les urgences sanitaires, adhésions et informations sur nos activités à Yeumbeul.
+                  Joignable 7j/7 pour les urgences sanitaires, adhésions et informations sur nos activités dans la Banlieue.
                 </p>
               </div>
 
@@ -150,13 +150,13 @@ export default function ContactPage() {
                   <MapPin className="w-6 h-6" />
                 </div>
                 <span className="text-xs font-bold uppercase tracking-wider text-slate-400">
-                  Siège & Permanence
+                  Base &amp; Permanence
                 </span>
                 <h3 className="text-lg font-bold text-slate-900 mt-1">
-                  Yeumbeul
+                  La Banlieue (Yeumbeul)
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-600 mt-2">
-                  {content.contact.address}, {content.contact.pays}. Près de l'École Aliou Kébé et du Terrain Bokk Xalaat.
+                  Basée dans la Banlieue ({content.contact.commune}), {content.contact.pays}.
                 </p>
               </div>
 
@@ -187,7 +187,7 @@ export default function ContactPage() {
                 Page Officielle Facebook de l'AUS
               </h2>
               <p className="text-sm text-slate-200 max-w-xl">
-                Suivez les diffusions en direct, les annonces urgentes et les albums photos de toutes nos journées médicales à Yeumbeul Nord.
+                Suivez les diffusions en direct, les annonces officielles et les albums photos de nos activités dans la Banlieue.
               </p>
               <p className="text-xs text-blue-300 font-mono">
                 {content.contact.facebookUrl}

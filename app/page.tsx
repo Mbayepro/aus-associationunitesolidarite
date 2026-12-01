@@ -104,7 +104,7 @@ export default function HomePage() {
             tag="AUS sur le Terrain"
             tagClass="text-aus-red-700 bg-red-50 border-red-100"
             title="Détail de nos interventions"
-            text="Consultez les fiches complètes de nos journées médicales gratuites, sensibilisations scolaires et panels citoyens à Yeumbeul et Guédiawaye."
+            text="Consultez les fiches complètes de nos journées médicales gratuites, sensibilisations scolaires et panels citoyens dans la Banlieue."
             link={{ href: "/actions", label: "Consulter tout l'historique" }}
           />
           <HomeActionsGrid />
@@ -130,13 +130,13 @@ export default function HomePage() {
                 <p className="italic text-slate-700">« {content.about.vision} »</p>
               </div>
               <div className="pt-2">
-                <Link
-                  href="/qui-sommes-nous"
-                  className="btn-shine group inline-flex items-center gap-2 px-6 py-3.5 rounded-full text-sm font-bold text-white bg-aus-blue-700 hover:bg-aus-blue-800 transition-all shadow hover:-translate-y-0.5"
-                >
-                  <span>En savoir plus sur l&apos;AUS et l&apos;équipe</span>
-                  <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-                </Link>
+                  <Link
+                    href="/qui-sommes-nous"
+                    className="btn-shine group inline-flex items-center gap-2 px-6 py-3.5 rounded-full text-sm font-bold text-white bg-aus-blue-700 hover:bg-aus-blue-800 transition-all shadow hover:-translate-y-0.5"
+                  >
+                    <span>En savoir plus sur l&apos;AUS</span>
+                    <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                  </Link>
               </div>
             </Reveal>
 
@@ -163,11 +163,11 @@ export default function HomePage() {
                   <div className="h-full p-5 rounded-2xl bg-gradient-to-br from-aus-blue-900 to-slate-900 bg-[length:200%_200%] animate-gradient-x text-white flex flex-col justify-between">
                     <div>
                       <span className="inline-flex items-center gap-1 text-xs font-bold px-2 py-0.5 rounded bg-aus-orange-500/30 text-aus-orange-300">
-                        <MapPin className="w-3 h-3" /> Zones d&apos;intervention
+                        <MapPin className="w-3 h-3" /> Ancrage territorial
                       </span>
-                      <h4 className="text-base font-bold text-white mt-2">Yeumbeul &amp; Guédiawaye</h4>
+                      <h4 className="text-base font-bold text-white mt-2">La Banlieue</h4>
                       <p className="text-xs text-slate-300 mt-1">
-                        Interventions sanitaires, éducatives et citoyennes à Yeumbeul et dans tout le département de Guédiawaye.
+                        Interventions sanitaires, éducatives et citoyennes au plus près des populations de la Banlieue.
                       </p>
                     </div>
                     <div className="mt-4 pt-3 border-t border-slate-800 text-[11px] text-emerald-400 font-semibold">
@@ -328,7 +328,7 @@ export default function HomePage() {
                 <Link href="/rejoindre" className="hover:text-emerald-300 transition-colors">
                   Rejoignez le mouvement AUS
                 </Link>{" "}
-                à Yeumbeul &amp; Guédiawaye
+                dans la Banlieue
               </h2>
               <p className="text-sm sm:text-base text-slate-300 max-w-2xl">
                 Bénévoles, médecins, étudiants, partenaires institutionnels : construisons ensemble des actions durables pour nos communautés.

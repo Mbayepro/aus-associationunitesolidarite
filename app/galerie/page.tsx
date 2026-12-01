@@ -8,7 +8,7 @@ import { Camera, Video as VideoIcon, ExternalLink } from "lucide-react";
 export const metadata: Metadata = {
   title: "Galerie Photos & Vidéos – AUS en Action",
   description:
-    "Explorez les photos et vidéos des activités de l'Association pour l'Unité et la Solidarité à Yeumbeul Nord : consultations médicales, dons de kits, panels et vie de quartier.",
+    "Explorez les photos et vidéos des activités de l'Association pour l'Unité et la Solidarité dans la Banlieue : consultations médicales, dons de kits et panels citoyens.",
 };
 
 export default function GaleriePage() {
@@ -24,7 +24,7 @@ export default function GaleriePage() {
             Galerie <span className="text-gradient-animated">Photos & Vidéos</span>
           </h1>
           <p className="mt-4 text-base sm:text-lg text-slate-600">
-            Revivez nos actions en immersion : consultations gratuites, sensibilisation des enfants et moments de communion avec la population de Yeumbeul Nord.
+            Revivez nos actions en immersion : consultations gratuites, sensibilisation des enfants et moments de solidarité dans la Banlieue.
           </p>
         </Reveal>
 
