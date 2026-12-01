@@ -30,7 +30,7 @@ const AUS_STORIES = [
     caption: "Consultations & Pharmacie solidaire gratuite",
     partnerTag: "Odontologie UCAD & Poste de Diamalaye",
     icon: Stethoscope,
-    accentRing: "from-aus-blue-500 via-sky-400 to-emerald-400",
+    accentRing: "from-sky-300 via-cyan-300 to-emerald-400",
   },
   {
     id: "ecoles",
@@ -45,7 +45,7 @@ const AUS_STORIES = [
     caption: "Programme Santé Solidaire dans les écoles & daaras",
     partnerTag: "Soutenu par Fonds Yaakaar • Impact Hub Dakar",
     icon: Smile,
-    accentRing: "from-emerald-400 via-teal-400 to-amber-400",
+    accentRing: "from-emerald-400 via-teal-300 to-amber-300",
   },
   {
     id: "citoyennete",
@@ -60,7 +60,7 @@ const AUS_STORIES = [
     caption: "Grand Panel Citoyen & Mobilisation des jeunes",
     partnerTag: "En synergie avec les acteurs citoyens",
     icon: Landmark,
-    accentRing: "from-aus-orange-500 via-amber-400 to-rose-500",
+    accentRing: "from-aus-orange-400 via-amber-300 to-rose-400",
   },
   {
     id: "ecologie",
@@ -75,7 +75,7 @@ const AUS_STORIES = [
     caption: "Projet Eco Edu & Sensibilisation écologique",
     partnerTag: "Écoles & Jeunesse de la Banlieue",
     icon: Sprout,
-    accentRing: "from-emerald-500 via-green-400 to-sky-400",
+    accentRing: "from-emerald-400 via-green-300 to-sky-300",
   },
 ];
 
@@ -113,28 +113,33 @@ export default function AusSignatureHero() {
     <section
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
-      className="relative overflow-hidden bg-gradient-to-br from-[#06152D] via-[#0B254E] to-[#071D3B] text-white pt-10 pb-20 sm:pt-14 sm:pb-24 lg:py-20"
+      className="relative overflow-hidden bg-gradient-to-br from-[#061838] via-[#0E3A7E] to-[#08234E] text-white pt-10 pb-20 sm:pt-14 sm:pb-24 lg:py-20"
     >
-      {/* Trame lumineuse et cercles d'Unité propres à l'identité AUS */}
+      {/* Photo de couverture officielle AUS en arrière-plan avec opacité équilibrée sur le fond bleu */}
+      <div aria-hidden="true" className="absolute inset-0 z-0 pointer-events-none">
+        <Image
+          src="/images/aus-couverture.jpg"
+          alt="Couverture Association pour l'Unité et la Solidarité"
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover object-[center_30%] opacity-[0.30]"
+        />
+        {/* Voile bleu AUS gardant le fond bleu riche tout en laissant distinguer la photo de couverture */}
+        <div className="absolute inset-0 bg-gradient-to-r from-[#071D42]/85 via-[#0E3A7E]/72 to-[#08224C]/78" />
+      </div>
+
+      {/* Lueurs décoratives subtiles */}
       <div
         aria-hidden="true"
-        className="absolute inset-0 opacity-[0.07] pointer-events-none"
-        style={{
-          backgroundImage:
-            "radial-gradient(circle at 2px 2px, rgba(255,255,255,0.9) 1px, transparent 0)",
-          backgroundSize: "32px 32px",
-        }}
-      />
-      <div
-        aria-hidden="true"
-        className="absolute -top-32 -left-32 w-[30rem] h-[30rem] rounded-full bg-aus-blue-600/25 blur-3xl pointer-events-none"
+        className="absolute -top-32 -left-32 w-[30rem] h-[30rem] rounded-full bg-aus-blue-500/25 blur-3xl pointer-events-none"
       />
       <div
         aria-hidden="true"
         className="absolute bottom-0 right-0 w-[28rem] h-[28rem] rounded-full bg-emerald-500/15 blur-3xl pointer-events-none"
       />
 
-      {/* Anneaux concentriques subtils rappelant le logo circulaire AUS */}
+      {/* Anneau concentrique subtil rappelant le logo circulaire AUS */}
       <div
         aria-hidden="true"
         className="hidden lg:block absolute right-[8%] top-1/2 -translate-y-1/2 w-[540px] h-[540px] rounded-full border border-white/10 pointer-events-none animate-spin-slow"
@@ -152,7 +157,7 @@ export default function AusSignatureHero() {
                 <span>Basée &amp; active dans la Banlieue</span>
               </span>
 
-              <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold bg-aus-blue-500/20 text-sky-200 border border-sky-400/25">
+              <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold bg-aus-blue-500/25 text-sky-200 border border-sky-400/25">
                 <ActiveIcon className="w-3.5 h-3.5 text-amber-300" />
                 <span>{current.badge}</span>
               </span>
@@ -169,14 +174,14 @@ export default function AusSignatureHero() {
                 </span>
               </h1>
 
-              <p className="text-sm sm:text-lg text-slate-200/90 max-w-xl leading-relaxed">
+              <p className="text-sm sm:text-lg text-slate-100/90 max-w-xl leading-relaxed">
                 {current.description}
               </p>
             </div>
 
-            {/* Sélecteur interactif des 4 axes de l'AUS (Design original en onglets tactiles) */}
+            {/* Sélecteur interactif des 4 axes de l'AUS */}
             <div className="pt-1">
-              <div className="inline-grid grid-cols-2 sm:grid-cols-4 gap-2 p-1.5 rounded-2xl bg-white/[0.06] border border-white/10 backdrop-blur-md w-full sm:w-auto">
+              <div className="inline-grid grid-cols-2 sm:grid-cols-4 gap-2 p-1.5 rounded-2xl bg-white/[0.08] border border-white/15 backdrop-blur-md w-full sm:w-auto">
                 {AUS_STORIES.map((story, idx) => {
                   const Icon = story.icon;
                   const isSelected = idx === activeIdx;
@@ -188,12 +193,12 @@ export default function AusSignatureHero() {
                       className={`flex items-center justify-center sm:justify-start gap-2 px-3.5 py-2.5 rounded-xl text-xs font-extrabold transition-all cursor-pointer ${
                         isSelected
                           ? "bg-white text-slate-950 shadow-lg scale-[1.02]"
-                          : "text-slate-300 hover:text-white hover:bg-white/10"
+                          : "text-slate-200 hover:text-white hover:bg-white/10"
                       }`}
                     >
                       <Icon
                         className={`w-3.5 h-3.5 shrink-0 ${
-                          isSelected ? "text-aus-blue-700" : "text-slate-400"
+                          isSelected ? "text-aus-blue-700" : "text-slate-300"
                         }`}
                       />
                       <span className="truncate">{story.tabLabel}</span>
@@ -203,7 +208,7 @@ export default function AusSignatureHero() {
               </div>
             </div>
 
-            {/* Boutons d'action AUS (Angles francs modernes rounded-2xl avec liseré tricolore) */}
+            {/* Boutons d'action AUS */}
             <div className="pt-2 flex flex-wrap items-center gap-3.5">
               <Link
                 href="/actions"
@@ -235,10 +240,9 @@ export default function AusSignatureHero() {
             </div>
           </div>
 
-          {/* COLONNE DROITE : Composition Architecturale Superposée (Signature AUS) */}
+          {/* COLONNE DROITE : Les photos d'actions conservées intactes */}
           <div className="lg:col-span-5 relative">
             <div className="relative mx-auto max-w-md lg:max-w-none">
-              {/* Cadre photo principal avec bordure lumineuse */}
               <div className="relative aspect-[4/4.3] w-full rounded-[32px] overflow-hidden border-2 border-white/20 shadow-2xl bg-slate-900">
                 {AUS_STORIES.map((story, idx) => (
                   <div
@@ -300,7 +304,7 @@ export default function AusSignatureHero() {
                 </div>
               </div>
 
-              {/* Vignette secondaire flottante en superposition (effet profondeur 3D) */}
+              {/* Vignette secondaire flottante en superposition */}
               <div className="hidden sm:flex absolute -bottom-6 -left-8 z-30 items-center gap-3 p-3 rounded-2xl bg-white text-slate-900 shadow-2xl border border-slate-100 max-w-[250px] animate-float-slow">
                 <div className="relative w-14 h-14 rounded-xl overflow-hidden shrink-0 bg-slate-100">
                   <Image
@@ -328,13 +332,13 @@ export default function AusSignatureHero() {
       {/* Onde courbe architecturale de séparation en bas */}
       <div
         aria-hidden="true"
-        className="absolute bottom-0 left-0 right-0 leading-none pointer-events-none"
+        className="absolute bottom-0 left-0 right-0 z-10 leading-none pointer-events-none"
       >
         <svg
           viewBox="0 0 1440 48"
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
-          className="w-full h-7 sm:h-10 preserve-3d"
+          className="w-full h-7 sm:h-10"
           preserveAspectRatio="none"
         >
           <path

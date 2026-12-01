@@ -55,6 +55,7 @@ import {
 } from "lucide-react";
 
 const PRESET_IMAGES = [
+  { label: "Photo officielle Groupe AUS", path: "/images/aus-couverture.jpg" },
   { label: "Consultation médicale", path: "/images/real-medical-1.jpg" },
   { label: "Équipe médicale", path: "/images/real-medical-2.jpg" },
   { label: "Sensibilisation enfants", path: "/images/real-sourire-1.jpg" },

@@ -113,8 +113,76 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 6. VALEURS FONDATRICES & IDENTITÉ AUS */}
-      <section className="relative py-16 sm:py-20 bg-white border-b border-slate-100 overflow-hidden">
+      {/* 6. SECTION DÉDIÉE : LA GRANDE FAMILLE DE L'AUS (PHOTO DE GROUPE OFFICIELLE) */}
+      <section className="py-16 sm:py-24 bg-white border-b border-slate-100 overflow-hidden">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+            {/* Grande Photo Officielle du Groupe AUS non rognée (ratio exact 3:2) */}
+            <Reveal variant="left" className="lg:col-span-7">
+              <div className="group relative rounded-[30px] overflow-hidden border-4 border-slate-100 shadow-2xl bg-slate-900">
+                <div className="relative aspect-[3/2] w-full">
+                  <Image
+                    src="/images/aus-couverture.jpg"
+                    alt="Les membres engagés de l'Association pour l'Unité et la Solidarité (AUS)"
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 58vw"
+                    className="object-cover object-center transition-transform duration-700 group-hover:scale-[1.03]"
+                  />
+                  <div className="absolute inset-x-0 bottom-0 h-1/4 bg-gradient-to-t from-slate-950/80 via-slate-950/25 to-transparent" />
+                  <div className="absolute bottom-4 left-5 right-5 flex flex-wrap items-center justify-between gap-2 text-white">
+                    <span className="text-xs sm:text-sm font-extrabold drop-shadow">
+                      Association pour l&apos;Unité et la Solidarité • « Unis pour un impact durable »
+                    </span>
+                    <span className="text-[11px] font-bold px-3 py-1 rounded-full bg-aus-blue-700/90 text-white backdrop-blur-sm">
+                      #AUSenAction
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </Reveal>
+
+            {/* Texte de présentation de la mobilisation bénévole AUS */}
+            <Reveal variant="right" delay={120} className="lg:col-span-5 space-y-5">
+              <span className="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-widest text-aus-blue-700 bg-blue-50 px-3 py-1 rounded-full border border-blue-100">
+                <Users className="w-3.5 h-3.5" />
+                La Famille AUS
+              </span>
+
+              <h2 className="text-3xl sm:text-4xl font-black text-slate-900 leading-tight">
+                Une jeunesse unie, engagée et 100 % bénévole
+                <AusQuadMark />
+              </h2>
+
+              <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
+                Derrière chaque consultation médicale gratuite, chaque sensibilisation dans les écoles et daaras et chaque panel citoyen, il y a des femmes et des hommes dévoués qui unissent leurs forces au service de la Banlieue.
+              </p>
+
+              <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200/90 space-y-1.5">
+                <span className="text-xs font-extrabold uppercase tracking-wider text-aus-orange-600 block">
+                  Notre Engagement Citoyen
+                </span>
+                <p className="text-xs sm:text-sm text-slate-700 font-medium leading-relaxed">
+                  Agir ensemble avec rigueur, fraternité et solidarité pour améliorer durablement la santé, l&apos;éducation et le cadre de vie des familles.
+                </p>
+              </div>
+
+              <div className="pt-1 flex flex-wrap items-center gap-3">
+                <Link
+                  href="/rejoindre"
+                  className="btn-shine group inline-flex items-center gap-2 px-6 py-3.5 rounded-2xl text-sm font-extrabold text-white bg-aus-blue-700 hover:bg-aus-blue-800 shadow-md transition-all hover:-translate-y-0.5"
+                >
+                  <Heart className="w-4 h-4 text-aus-red-400 fill-current" />
+                  <span>Rejoindre la famille AUS</span>
+                  <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+                </Link>
+              </div>
+            </Reveal>
+          </div>
+        </div>
+      </section>
+
+      {/* 7. VALEURS FONDATRICES & IDENTITÉ AUS */}
+      <section className="relative py-16 sm:py-20 bg-slate-50/50 border-b border-slate-200 overflow-hidden">
         <div
           className="absolute -right-32 top-10 w-96 h-96 rounded-full bg-emerald-50 blur-3xl animate-blob pointer-events-none"
           aria-hidden="true"

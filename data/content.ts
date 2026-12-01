@@ -495,6 +495,14 @@ export const content: AssociationContent = {
       caption: "Atelier pédagogique d'hygiène avec les talibés et maîtres coraniques.",
       date: "Mai 2026",
     },
+    {
+      id: "gal-famille-aus",
+      title: "La grande famille des membres de l'AUS",
+      category: "Communauté",
+      image: "/images/aus-couverture.jpg",
+      caption: "Les membres engagés de l'Association pour l'Unité et la Solidarité réunis autour de la banderole officielle.",
+      date: "2026",
+    },
   ],
 
   videos: [

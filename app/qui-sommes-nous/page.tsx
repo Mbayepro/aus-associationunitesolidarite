@@ -119,7 +119,7 @@ export default function QuiSommesNousPage() {
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent flex items-end p-6">
                       <span className="text-white text-sm font-bold">
-                        Solidarité agissante sur le terrain à Diamalaye
+                        Solidarité agissante sur le terrain dans la Banlieue
                       </span>
                     </div>
                   </div>
